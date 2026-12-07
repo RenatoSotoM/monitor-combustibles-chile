@@ -32,7 +32,7 @@ Modelo Estrella & Vistas Analíticas (data/gold/*.parquet / *.csv)
 ## KPIs Actualizados Automáticamente
 
 <!-- KPI_START -->
-**Última actualización:** `2026-12-06 22:27 -03`
+**Última actualización:** `2026-12-06 22:31 -03`
 
 ### Salud del Pipeline (Data Quality)
 - **Estaciones activas:** 1.797
