@@ -1,0 +1,51 @@
+name: Ingesta Diaria Combustibles Chile
+
+on:
+  schedule:
+    # 11:00 UTC y 21:00 UTC ≈ 08:00 y 18:00 hora de Chile (CLT/CLST)
+    - cron: "0 11,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingesta-y-transformacion:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Extraer precios CNE (Bencina en Línea)
+        run: python src/extract_cne.py
+
+      - name: Extraer indicadores económicos (mindicador.cl)
+        run: python src/extract_mindicador.py
+
+      - name: Transformar y exportar capa Gold en DuckDB
+        run: python src/transform_duckdb.py
+
+      - name: Actualizar KPIs en README.md
+        run: python src/update_readme.py
+
+      - name: Commit y push automático si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/ data/gold/ README.md
+          if git diff --staged --quiet; then
+            echo "Sin cambios nuevos para commitear."
+          else
+            git commit -m "chore: ingesta automatica combustibles $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
