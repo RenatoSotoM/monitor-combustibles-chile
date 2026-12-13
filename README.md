@@ -32,11 +32,11 @@ Modelo Estrella & Vistas Analíticas (data/gold/*.parquet / *.csv)
 ## KPIs Actualizados Automáticamente
 
 <!-- KPI_START -->
-**Última actualización:** `2026-12-12 00:51 -03`
+**Última actualización:** `2026-12-12 23:28 -03`
 
 ### Salud del Pipeline (Data Quality)
 - **Estaciones activas:** 1.798
-- **Registros evaluados:** 12.115 (11.931 válidos / 184 anomalías filtradas)
+- **Registros evaluados:** 12.596 (12.412 válidos / 184 anomalías filtradas)
 - **Desglose de anomalías:** `rezago_mayor_30_dias`: 152, `precio_atipico`: 20, `coordenadas_invalidas`: 8, `precio_nulo | rezago_mayor_30_dias`: 4
 
 ### Resumen Nacional (último snapshot válido)
@@ -44,7 +44,7 @@ Modelo Estrella & Vistas Analíticas (data/gold/*.parquet / *.csv)
 |---|---:|---:|---:|---:|---:|
 | Gasolina 93 | 1.956 | $1.555 | $1.437 | $1.959 | 16.10 L |
 | Gasolina 95 | 1.950 | $1.592 | $1.478 | $1.933 | 15.72 L |
-| Gasolina 97 | 1.759 | $1.632 | $1.519 | $1.881 | 15.32 L |
+| Gasolina 97 | 1.759 | $1.632 | $1.519 | $1.881 | 15.33 L |
 | Diésel | 1.997 | $1.495 | $1.373 | $1.802 | 16.74 L |
 <!-- KPI_END -->
 
