@@ -32,11 +32,11 @@ Modelo Estrella & Vistas Analíticas (data/gold/*.parquet / *.csv)
 ## KPIs Actualizados Automáticamente
 
 <!-- KPI_START -->
-**Última actualización:** `2026-12-16 17:06 -03`
+**Última actualización:** `2026-12-16 22:39 -03`
 
 ### Salud del Pipeline (Data Quality)
 - **Estaciones activas:** 1.799
-- **Registros evaluados:** 14.645 (14.417 válidos / 228 anomalías filtradas)
+- **Registros evaluados:** 15.120 (14.892 válidos / 228 anomalías filtradas)
 - **Desglose de anomalías:** `rezago_mayor_30_dias`: 195, `precio_atipico`: 20, `coordenadas_invalidas`: 8, `precio_nulo | rezago_mayor_30_dias`: 5
 
 ### Resumen Nacional (último snapshot válido)
