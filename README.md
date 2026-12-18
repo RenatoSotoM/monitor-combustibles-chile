@@ -32,20 +32,20 @@ Modelo Estrella & Vistas Analíticas (data/gold/*.parquet / *.csv)
 ## KPIs Actualizados Automáticamente
 
 <!-- KPI_START -->
-**Última actualización:** `2026-12-16 22:39 -03`
+**Última actualización:** `2026-12-17 21:00 -03`
 
 ### Salud del Pipeline (Data Quality)
-- **Estaciones activas:** 1.799
-- **Registros evaluados:** 15.120 (14.892 válidos / 228 anomalías filtradas)
-- **Desglose de anomalías:** `rezago_mayor_30_dias`: 195, `precio_atipico`: 20, `coordenadas_invalidas`: 8, `precio_nulo | rezago_mayor_30_dias`: 5
+- **Estaciones activas:** 1.800
+- **Registros evaluados:** 19.199 (18.966 válidos / 233 anomalías filtradas)
+- **Desglose de anomalías:** `rezago_mayor_30_dias`: 195, `precio_atipico`: 22, `coordenadas_invalidas`: 11, `precio_nulo | rezago_mayor_30_dias`: 5
 
 ### Resumen Nacional (último snapshot válido)
 | Combustible | Registros válidos | Precio Promedio (CLP/L) | Mínimo (CLP/L) | Máximo (CLP/L) | Litros por $25.000 CLP (prom.) |
 |---|---:|---:|---:|---:|---:|
-| Gasolina 93 | 1.948 | $1.554 | $1.437 | $1.959 | 16.10 L |
-| Gasolina 95 | 1.944 | $1.591 | $1.478 | $1.973 | 15.72 L |
-| Gasolina 97 | 1.754 | $1.632 | $1.519 | $1.881 | 15.33 L |
-| Diésel | 1.987 | $1.494 | $1.373 | $1.802 | 16.75 L |
+| Gasolina 93 | 1.960 | $1.554 | $1.438 | $1.939 | 16.11 L |
+| Gasolina 95 | 1.956 | $1.591 | $1.479 | $1.973 | 15.73 L |
+| Gasolina 97 | 1.763 | $1.631 | $1.520 | $1.886 | 15.33 L |
+| Diésel | 1.999 | $1.495 | $1.373 | $1.837 | 16.74 L |
 <!-- KPI_END -->
 
 ## Ejecución Local
